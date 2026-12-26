@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · TabVault</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px 64px;
+    color: #1b1d24;
+    background: #f4f5fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e9ef; background: #15161c; }
+    a { color: #a5a5f5; }
+    .card { background: #1e2029 !important; border-color: #2f3240 !important; }
+    .muted { color: #9aa0ae !important; }
+  }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  .muted { color: #6c7382; margin-top: 0; }
+  .card {
+    background: #fff;
+    border: 1px solid #e3e6ef;
+    border-radius: 12px;
+    padding: 20px 24px;
+  }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  footer { margin-top: 40px; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+  <h1>Política de privacidad de TabVault</h1>
+  <p class="muted">Última actualización: 26 de diciembre de 2026</p>
+
+  <div class="card">
+    <p><strong>Resumen:</strong> TabVault no recopila, no transmite y no vende datos personales. Todo lo que guardas se queda en tu navegador.</p>
+  </div>
+
+  <h2>1. Quién es el responsable</h2>
+  <p>
+    TabVault es una extensión de navegador para Chrome y navegadores compatibles.
+    Responsable: <strong>Samuel</strong>.
+    Contacto: <strong>[tu-correo@ejemplo.com]</strong>.
+  </p>
+
+  <h2>2. Qué datos trata la extensión</h2>
+  <p>TabVault guarda solo lo necesario para su función:</p>
+  <ul>
+    <li>El nombre que tú pones a cada espacio guardado.</li>
+    <li>La lista de pestañas de la ventana que guardas: título y dirección (URL).</li>
+    <li>La fecha de creación del espacio.</li>
+  </ul>
+  <p>Estos datos se guardan con la API <code>chrome.storage.local</code> en tu propio equipo. No se sincronizan con tu cuenta ni salen de tu navegador.</p>
+
+  <h2>3. Qué datos NO recopila</h2>
+  <ul>
+    <li>No hay cuentas, registro ni inicio de sesión.</li>
+    <li>No hay servidores propios ni de terceros que reciban datos.</li>
+    <li>No hay análisis, métricas, rastreo ni publicidad.</li>
+    <li>No se lee el contenido de las páginas; solo se leen los títulos y direcciones de las pestañas abiertas para mostrarlos y guardarlos.</li>
+    <li>No se venden datos a terceros.</li>
+  </ul>
+
+  <h2>4. Permisos y por qué se usan</h2>
+  <ul>
+    <li><strong>tabs</strong>: listar las pestañas abiertas, guardarlas, enfocarlas y abrir las que contiene un espacio restaurado.</li>
+    <li><strong>storage</strong>: guardar los espacios en tu equipo.</li>
+    <li><strong>favicon</strong>: mostrar el icono de cada pestaña en la lista.</li>
+  </ul>
+
+  <h2>5. Ventanas de incógnito</h2>
+  <p>Si activas el permiso de incógnito y guardas una ventana de incógnito, su lista de pestañas se guarda en el mismo almacenamiento local de la extensión, en tu equipo. No se envía a ningún sitio.</p>
+
+  <h2>6. Cómo borrar tus datos</h2>
+  <p>Puedes borrar cada espacio desde la propia extensión con el botón «Borrar». Si desinstalas TabVault o borras los datos de la extensión en tu navegador, se eliminan todos los espacios guardados.</p>
+
+  <h2>7. Cambios en esta política</h2>
+  <p>Si esta política cambia, se publicará la nueva versión en esta misma página con una fecha de actualización. Los cambios importantes se indicarán en la ficha de la extensión.</p>
+
+  <h2>8. Contacto</h2>
+  <p>Para cualquier duda sobre privacidad, escribe a <strong>[tu-correo@ejemplo.com]</strong>.</p>
+</body>
+</html>
